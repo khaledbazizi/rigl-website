@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>شروط الاستخدام - Rigl</title>
+  <link rel="icon" href="assets/logo.png"><link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="brand" href="index.html"><img src="assets/logo.png" alt="" onerror="this.style.visibility='hidden'">Rigl</a>
+  <button id="theme" class="ctl" aria-label="Theme">&#9680;</button>
+</div></header>
+<main class="doc">
+  <h1>شروط الاستخدام</h1>
+  <p class="note">مسودة قيد المراجعة القانونية. Draft pending legal review.</p>
+  <h2>1. التعريف بالمنصة</h2>
+  <p>هذه المنصة وسيط يربط بين المشترين والبائعين. المنصة ليست البائع، وكل بائع مسؤول عن منتجاته وأسعارها وجودتها.</p>
+  <h2>2. الحجز والدفع</h2>
+  <p>عند الحجز يتم إرسال الطلب إلى البائع. الدفع نقداً عند التسليم فقط، ولا يتم أي دفع إلكتروني داخل التطبيق.</p>
+  <h2>3. التوصيل</h2>
+  <p>التوصيل يتم من طرف البائع أو شركة توصيل يختارها، وليس من طرف المنصة. يلتزم المشتري بإدخال عنوان ورقم هاتف صحيحين.</p>
+  <h2>4. التزامات المشتري</h2>
+  <p>يلتزم المشتري باستلام طلباته التي تم قبولها. تكرار عدم الاستلام قد يؤدي إلى تقييد الحساب أو حظره.</p>
+  <h2>5. التزامات البائع</h2>
+  <p>يلتزم البائع بعرض معلومات صحيحة عن منتجاته، وبتحديث المخزون، وبتسليم الطلبات المقبولة. تخضع حسابات البائعين لموافقة الإدارة.</p>
+  <h2>6. التقييمات والمحتوى</h2>
+  <p>يمكن للمشتري تقييم المنتج مرة واحدة بعد اكتمال الطلب. يحق للإدارة حذف أي محتوى مسيء أو مخالف.</p>
+  <h2>7. إيقاف الحساب</h2>
+  <p>يحق للإدارة تعليق أو حظر أي حساب يخالف هذه الشروط أو يسيء استخدام المنصة.</p>
+  <h2>8. تعديل الشروط</h2>
+  <p>يجوز تعديل هذه الشروط عند الحاجة، ويُعد الاستمرار في استخدام التطبيق موافقة على النسخة المحدّثة.</p>
+</main>
+<script>
+const t = localStorage.getItem("theme") || (matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+document.documentElement.dataset.theme = t;
+document.getElementById("theme").onclick = () => {
+  const n = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+  document.documentElement.dataset.theme = n; localStorage.setItem("theme", n);
+};
+</script>
+</body>
+</html>

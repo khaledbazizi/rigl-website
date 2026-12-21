@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rigl</title>
+  <meta name="description" content="Rigl: reserve in the app, pay in cash on delivery. Local stores in Algeria.">
+  <meta property="og:title" content="Rigl">
+  <meta property="og:description" content="Buy and sell, simply.">
+  <meta property="og:image" content="assets/logo.png">
+  <link rel="icon" href="assets/logo.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#"><img src="assets/logo.png" alt="" onerror="this.style.visibility='hidden'">Rigl</a>
+    <nav>
+      <a href="#buyers" data-i18n="nav_buyers"></a>
+      <a href="#sellers" data-i18n="nav_sellers"></a>
+      <a href="#screens" data-i18n="nav_screens"></a>
+      <a href="#faq" data-i18n="nav_faq"></a>
+    </nav>
+    <select id="lang" class="ctl" aria-label="Language"><option value="en">EN</option><option value="fr">FR</option><option value="ar">عربي</option></select>
+    <button id="theme" class="ctl" aria-label="Theme">&#9680;</button>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1 data-i18n="hero_title"></h1>
+      <p class="lead" data-i18n="hero_sub"></p>
+      <div class="stores">
+        <a class="btn android-btn" data-store="buyer"><span class="android-mark">ANDROID</span><span data-i18n="dl_buyer"></span></a>
+        <a class="btn alt android-btn" data-store="vendor"><span class="android-mark">ANDROID</span><span data-i18n="dl_vendor"></span></a>
+      </div>
+    </div>
+    <div class="phones">
+      <button class="phone-preview" type="button" data-preview="assets/screens/buyer-1.png" aria-label="Preview buyer app">
+        <div class="phone"><img src="assets/screens/buyer-1.png" alt="Rigl buyer app"></div>
+      </button>
+      <button class="phone-preview shift" type="button" data-preview="assets/screens/vendor-1.png" aria-label="Preview vendor app">
+        <div class="phone"><img src="assets/screens/vendor-1.png" alt="Rigl vendor app"></div>
+      </button>
+    </div>
+  </div>
+</section>
+
+<section class="alt-bg">
+  <div class="wrap">
+    <h2 data-i18n="how_title"></h2>
+    <div class="steps"><div class="card reveal"><div class="n">1</div><h3 data-i18n="s1_t"></h3><p data-i18n="s1_d"></p></div><div class="card reveal"><div class="n">2</div><h3 data-i18n="s2_t"></h3><p data-i18n="s2_d"></p></div><div class="card reveal"><div class="n">3</div><h3 data-i18n="s3_t"></h3><p data-i18n="s3_d"></p></div></div>
+  </div>
+</section>
+
+<section id="buyers">
+  <div class="wrap">
+    <h2 data-i18n="buy_title"></h2>
+    <div class="grid"><div class="card reveal"><h3 data-i18n="b1_t"></h3><p data-i18n="b1_d"></p></div><div class="card reveal"><h3 data-i18n="b2_t"></h3><p data-i18n="b2_d"></p></div><div class="card reveal"><h3 data-i18n="b3_t"></h3><p data-i18n="b3_d"></p></div></div>
+  </div>
+</section>
+
+<section id="sellers" class="alt-bg">
+  <div class="wrap">
+    <h2 data-i18n="sell_title"></h2>
+    <div class="grid"><div class="card reveal"><h3 data-i18n="v1_t"></h3><p data-i18n="v1_d"></p></div><div class="card reveal"><h3 data-i18n="v2_t"></h3><p data-i18n="v2_d"></p></div><div class="card reveal"><h3 data-i18n="v3_t"></h3><p data-i18n="v3_d"></p></div></div>
+  </div>
+</section>
+
+<section id="screens">
+  <div class="wrap">
+    <h2 data-i18n="scr_title"></h2>
+    <p class="screens-intro" data-i18n="scr_sub"></p>
+
+    <div class="shots">
+      <figure class="reveal"><button class="screenshot" type="button" data-preview="assets/screens/buyer-1.png"><img src="assets/screens/buyer-1.png" alt="Rigl home"></button><figcaption data-i18n="scr_b1"></figcaption></figure>
+      <figure class="reveal"><button class="screenshot" type="button" data-preview="assets/screens/buyer-2.png"><img src="assets/screens/buyer-2.png" alt="Rigl product"></button><figcaption data-i18n="scr_b2"></figcaption></figure>
+      <figure class="reveal"><button class="screenshot" type="button" data-preview="assets/screens/buyer-3.png"><img src="assets/screens/buyer-3.png" alt="Rigl orders"></button><figcaption data-i18n="scr_b3"></figcaption></figure>
+      <figure class="reveal"><button class="screenshot" type="button" data-preview="assets/screens/buyer-4.png"><img src="assets/screens/buyer-4.png" alt="Rigl following"></button><figcaption data-i18n="scr_b4"></figcaption></figure>
+      <figure class="reveal"><button class="screenshot" type="button" data-preview="assets/screens/vendor-1.png"><img src="assets/screens/vendor-1.png" alt="Vendor dashboard"></button><figcaption data-i18n="scr_v1"></figcaption></figure>
+      <figure class="reveal"><button class="screenshot" type="button" data-preview="assets/screens/vendor-2.png"><img src="assets/screens/vendor-2.png" alt="Vendor orders"></button><figcaption data-i18n="scr_v2"></figcaption></figure>
+      <figure class="reveal"><button class="screenshot" type="button" data-preview="assets/screens/vendor-3.png"><img src="assets/screens/vendor-3.png" alt="Vendor products"></button><figcaption data-i18n="scr_v3"></figcaption></figure>
+      <figure class="reveal"><button class="screenshot" type="button" data-preview="assets/screens/vendor-4.png"><img src="assets/screens/vendor-4.png" alt="Vendor delivery"></button><figcaption data-i18n="scr_v4"></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="alt-bg">
+  <div class="wrap faq">
+    <h2 data-i18n="faq_title"></h2>
+    <details><summary data-i18n="q1"></summary><p data-i18n="a1"></p></details>
+    <details><summary data-i18n="q2"></summary><p data-i18n="a2"></p></details>
+    <details><summary data-i18n="q3"></summary><p data-i18n="a3"></p></details>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2 data-i18n="cta_title"></h2>
+    <div class="stores">
+      <a class="btn android-btn" data-store="buyer"><span class="android-mark">ANDROID</span><span data-i18n="dl_buyer"></span></a>
+      <a class="btn alt android-btn" data-store="vendor"><span class="android-mark">ANDROID</span><span data-i18n="dl_vendor"></span></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button class="lightbox-close" type="button" aria-label="Close">&times;</button>
+  <button class="lightbox-prev" type="button" aria-label="Previous image">&#10094;</button>
+  <div class="lightbox-content">
+    <img src="" alt="">
+    <p></p>
+  </div>
+  <button class="lightbox-next" type="button" aria-label="Next image">&#10095;</button>
+</div>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <a href="privacy.html" data-i18n="f_privacy"></a>
+      <a href="terms.html" data-i18n="f_terms"></a>
+      <a href="delete-account.html" data-i18n="f_delete"></a>
+    </div>
+    <div><span data-i18n="f_contact"></span>: <a data-email></a></div>
+  </div>
+</footer>
+
+<script src="js/config.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

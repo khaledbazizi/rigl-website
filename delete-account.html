@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Delete your Rigl account</title>
+  <link rel="icon" href="assets/logo.png"><link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="brand" href="index.html"><img src="assets/logo.png" alt="" onerror="this.style.visibility='hidden'">Rigl</a>
+  <select id="lang" class="ctl"><option value="en">EN</option><option value="fr">FR</option><option value="ar">عربي</option></select>
+  <button id="theme" class="ctl" aria-label="Theme">&#9680;</button>
+</div></header>
+<main class="doc">
+  <h1 data-i18n="d_title"></h1>
+  <p data-i18n="d_intro"></p>
+  <h2 data-i18n="d_in_app"></h2>
+  <ol><li data-i18n="d_s1"></li><li data-i18n="d_s2"></li><li data-i18n="d_s3"></li></ol>
+  <h2 data-i18n="d_what"></h2>
+  <p data-i18n="d_what_p"></p>
+  <h2 data-i18n="d_help"></h2>
+  <p><span data-i18n="d_help_p"></span> <a data-email></a></p>
+</main>
+<script src="js/config.js"></script>
+<script src="js/i18n.js"></script>
+<script>
+window.PAGE_T = {
+  d_title: ["Delete your account", "Supprimer votre compte", "حذف حسابك"],
+  d_intro: ["You can delete your Rigl or Rigl vendor account at any time.", "Vous pouvez supprimer votre compte Rigl ou Rigl vendor à tout moment.", "يمكنك حذف حسابك في Rigl أو Rigl vendor في أي وقت."],
+  d_in_app: ["In the app", "Dans l'application", "من التطبيق"],
+  d_s1: ["Open the Account tab (sellers: the Store tab).", "Ouvrez l'onglet Compte (vendeurs : l'onglet Boutique).", "افتح تبويب الحساب (للبائعين: تبويب المتجر)."],
+  d_s2: ["Tap Account ownership.", "Touchez Propriété du compte.", "اضغط على ملكية الحساب."],
+  d_s3: ["Tap Delete my account and confirm. You must have no open orders.", "Touchez Supprimer mon compte et confirmez. Vous ne devez avoir aucune commande en cours.", "اضغط حذف حسابي وأكّد. يجب ألا يكون لديك طلبات مفتوحة."],
+  d_what: ["What is deleted", "Ce qui est supprimé", "ما الذي يُحذف"],
+  d_what_p: ["Your name, phone number, saved products, notifications and device tokens. Orders and reviews stay for the other side, without your personal details. A seller's store is closed and its products are removed.", "Votre nom, numéro de téléphone, produits enregistrés, notifications et appareils. Les commandes et avis restent visibles pour l'autre partie, sans vos données personnelles. La boutique d'un vendeur est fermée et ses produits retirés.", "اسمك ورقم هاتفك والمنتجات المحفوظة والإشعارات والأجهزة. تبقى الطلبات والتقييمات للطرف الآخر دون بياناتك الشخصية. يُغلق متجر البائع وتُزال منتجاته."],
+  d_help: ["Cannot open the app?", "Impossible d'ouvrir l'application ?", "لا تستطيع فتح التطبيق؟"],
+  d_help_p: ["Write to us from your registered phone number:", "Écrivez-nous en indiquant votre numéro enregistré :", "راسلنا مع ذكر رقم هاتفك المسجل:"],
+};
+</script>
+<script src="js/main.js"></script>
+</body>
+</html>

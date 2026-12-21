@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>سياسة الخصوصية - Rigl</title>
+  <link rel="icon" href="assets/logo.png"><link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="brand" href="index.html"><img src="assets/logo.png" alt="" onerror="this.style.visibility='hidden'">Rigl</a>
+  <button id="theme" class="ctl" aria-label="Theme">&#9680;</button>
+</div></header>
+<main class="doc">
+  <h1>سياسة الخصوصية</h1>
+  <p class="note">مسودة قيد المراجعة القانونية. Draft pending legal review.</p>
+  <h2>1. البيانات التي نجمعها</h2>
+  <p>رقم الهاتف (واتساب)، والاسم إن أدخلته، وعنوان التوصيل ورقم الهاتف الذي تدخله عند الحجز، وقائمة المنتجات المحفوظة وطلباتك وتقييماتك.</p>
+  <h2>2. كيف نستخدمها</h2>
+  <p>نستخدم رقم الهاتف لتسجيل الدخول عبر رمز تحقق. ونستخدم بيانات الطلب لتنفيذه وعرض حالته وسجله.</p>
+  <h2>3. مشاركة البيانات</h2>
+  <p>عند الحجز يصل عنوان التوصيل ورقم الهاتف والملاحظة إلى البائع المعني بالطلب فقط لأجل التوصيل. لا نبيع بياناتك لأي جهة.</p>
+  <h2>4. حماية البيانات</h2>
+  <p>نحتفظ برموز التحقق بشكل مشفّر وبمدة صلاحية قصيرة، ونقيّد الوصول إلى البيانات حسب نوع الحساب.</p>
+  <h2>5. حقوقك</h2>
+  <p>يمكنك طلب تعديل بياناتك أو حذف حسابك عبر التواصل معنا.</p>
+</main>
+<script>
+const t = localStorage.getItem("theme") || (matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
+document.documentElement.dataset.theme = t;
+document.getElementById("theme").onclick = () => {
+  const n = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+  document.documentElement.dataset.theme = n; localStorage.setItem("theme", n);
+};
+</script>
+</body>
+</html>
